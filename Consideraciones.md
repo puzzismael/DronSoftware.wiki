@@ -45,6 +45,7 @@
   
 
 * Problemas con Git hub
+
   Hemos realizado las iteraciones como se refleja en el calendario aunque las subimos a último momento como se puede ver 
   en los commits, debido a un problema con gitHub y eclipse, tambien hemos querido hacer las ramas necesarias pora 
   cada iteración, pero debido a un error de gitHub no hemos podido hacerlo, aunque esa era la idea original, solo hay
