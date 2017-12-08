@@ -42,5 +42,13 @@
   Para la iteración 6, 8 y 9 hemos usado un solo módulo por cada iteración. Aunque comparte clases con otras iteraciones 
   , les ocurre lo mismo que a la iteración 4.
   Para la iteración 10, 11 y 12 hemos usado un solo módulo ya que por ejemplo comparten la misma interfaz gráfica.
+  
+
+* Problemas con Git hub
+  Hemos realizado las iteraciones como se refleja en el calendario aunque las subimos a último momento como se puede ver 
+  en los commits, debido a un problema con gitHub y eclipse, tambien hemos querido hacer las ramas necesarias pora 
+  cada iteración, pero debido a un error de gitHub no hemos podido hacerlo, aunque esa era la idea original, solo hay
+  una rama principal. Y hemos realizado el siguiente versionado : 0.1(terminal); 0.2(interfaces); 0.3(Bases de datos).Por 
+  supuesto tambien hemos tenido encuenta la correción de errores y la actualización del código para este versionado 
  
  
