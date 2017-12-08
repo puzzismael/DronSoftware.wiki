@@ -1,2 +1,3 @@
 Para hacerle mas fácil el uso de nuestra plataforma Spotify al usuario final , hemos decidido realizar un manual donde viene explicado como instalar todo lo relacionado con MySQL , como importar las bases de datos necesarias , como usar nuestra aplicación ....
+
 https://drive.google.com/open?id=1_lnfrIxjPJbmvIZzpS91H57DrZtXew99
