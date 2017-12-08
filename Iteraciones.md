@@ -1,2 +1,2 @@
 En el siguiente enlace se puede acceder a un documento con toda la información sobre las iteraciones que hemos implementado para realizar nuestro proyecto, hemos decidido hacer 12 iteraciones, hay información sobre las diferentes fases de nuestras iteraciones.
-https://drive.google.com/open?id=1f3YJQ5KwgBuk6gLGoCnbDIuBlqNRWSwk
+https://drive.google.com/open?id=1qLHM1M1zIZH0_-UAWZhl6DLEpFgy9cwG
