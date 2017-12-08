@@ -1,10 +1,13 @@
 * Diagramas
+  
   Hemos realizado los siguientes diagramas: Diagramas de casos de uso , Diagramas de diseño ,diagramas de clases...
   Tanto el diagrama de casos de uso , como el de diseño hemos considerado hacerlos para un sistema Spotify Client-Server , 
   aunque hemos decidido(e implementado) una aplicación de escritorio con bases de datos, que simula una plataforma 
   Spotify. El diagrama de clases si refleja el proyecto que hemos realizado.
 
+
 * Iteraciones
+  
   Hemos decidido realizar las siguientes iteraciones.
   Iteración 1. Debe dar soporte a añadir nuevas canciones y álbumes con sus precios correspondientes
   para ser compradas tanto individualmente como en el álbum en el que han sido publicadas.
@@ -24,7 +27,9 @@
   archivos guardados en el dispositivo cuando éste permita almacenamiento.
   Iteración 12. Debe dar soporte al borrado y modificación de las listas de cancionedulos
 
+
 * Modulos.
+  
   Hemos decidido implementar los siguientes módulos, para la iteración 1, 2 y 3 hemos usado un solo módulo, ya que 
   aunque se utilizaban interfaces diferentes se compartían las mismas clases de la capa de dominio y persistencia,
   aunque por supuesto se implementaban funcionalidades diferentes.
