@@ -1,1 +1,1 @@
-https://drive.google.com/open?id=12vRiEn_EQNV3KvvVAEFkG1iQb7PytPiJ
+En el siguiente enlace podremos encontrar todo lo relacionado con la planificación de nuestro proyecto:
