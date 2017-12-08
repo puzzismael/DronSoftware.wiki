@@ -1,6 +1,8 @@
 En esta wiki se encuentra toda la documentación relacionada con la realización de la práctica.
 Se pueden encontrar los siguientes  elementos:
 * Actas  de las reuniones
+* Calendario
+* Diagramas
 * Enunciado de la práctica
 * Gestión de la calidad
 * Gestión de la configuración
