@@ -11,21 +11,21 @@
   Hemos decidido realizar las siguientes iteraciones.
   Iteración 1. Debe dar soporte a añadir nuevas canciones y álbumes con sus precios correspondientes
   para ser compradas tanto individualmente como en el álbum en el que han sido publicadas.
-  Iteración 2. Debe dar soporte para modificar los metadatos de las canciones, así como el precio
-  Iteración 3. Debe dar soporte para eliminar canciones y álbumes
-  Iteración 4. Debe dar soporte para buscar canciones por álbumes, artistas, y/o título
-  Iteración 5. Debe dar soporte a la creación de usuarios de forma automática y manual
+  Iteración 2. Debe dar soporte para modificar los metadatos de las canciones, así como el precio.
+  Iteración 3. Debe dar soporte para eliminar canciones y álbumes.
+  Iteración 4. Debe dar soporte para buscar canciones por álbumes, artistas, y/o título.
+  Iteración 5. Debe dar soporte a la creación de usuarios de forma automática y manual.
   Iteración 6. Debe dar soporte a la adquisición de productos (álbumes o canciones) por parte de los
   usuarios, manteniendo una lista de quién ha comprado qué, y de permitir los pagos a través de
-  cadenas de pago (tipo PayP*l)
+  cadenas de pago (tipo PayP*l).
   Iteración 7. Debe dar soporte a la eliminación de usuarios.
   Iteración 8. Debe dar soporte al envío de mensajes a los usuarios.
-  Iteración 9. Debe permitir gestionar la creación y login de los usuarios
+  Iteración 9. Debe permitir gestionar la creación y login de los usuarios.
   Iteración 10. Debe dar soporte a la adquisición de canciones y/o álbumes, lo que implica gestionar también
   los pagos correspondientes.
   Iteración 11. Debe dar soporte a la reproducción de canciones y álbumes, bien en streaming, bien desde
   archivos guardados en el dispositivo cuando éste permita almacenamiento.
-  Iteración 12. Debe dar soporte al borrado y modificación de las listas de cancionedulos
+  Iteración 12. Debe dar soporte al borrado y modificación de las listas de canciones.
 
 
 * Modulos.
