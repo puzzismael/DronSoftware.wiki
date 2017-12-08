@@ -11,3 +11,4 @@ Se pueden encontrar los siguientes  elementos:
 * Manual de usuario
 * Plan económico
 * Planificación
+* Realización de las iteraciones, commits y versionado
