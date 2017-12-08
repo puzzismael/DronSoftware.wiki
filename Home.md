@@ -2,6 +2,7 @@ En esta wiki se encuentra toda la documentación relacionada con la realización
 Se pueden encontrar los siguientes  elementos:
 * Actas  de las reuniones
 * Calendario
+* Consideraciones
 * Diagramas
 * Enunciado de la práctica
 * Gestión de la calidad
