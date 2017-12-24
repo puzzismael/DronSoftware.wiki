@@ -1,4 +1,5 @@
 Clases de equivalencia,valores límite y conjeturas: 
+
 https://drive.google.com/open?id=1rQJcl3cwJ3WWyR36PAVKWj6qpytzXEm
 
 Plan de pruebas: 
